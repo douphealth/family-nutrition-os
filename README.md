@@ -69,6 +69,10 @@ React 19 · TanStack Start / Router · TypeScript · Tailwind CSS v4 · Recharts
 This app provides general nutrition information and is not a substitute for advice from a
 doctor or registered dietitian, especially for children, pregnancy or medical conditions.
 
+## Contributing
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md): set-up, checks and the rules for data and nutrition values.
+
 ## License
 
 See [LICENSE](./LICENSE).
